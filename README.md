@@ -38,8 +38,3 @@ The tests use a temporary SQLite file, so there is nothing to install or configu
 - I have only run this on SQLite. If you use SQL Server or PostgreSQL, run the tests against that provider first. What the pattern needs is a database that enforces the primary key.
 - This is a sample for learning, not a library. There is no broker, background worker or cleanup job here.
 
-## License
-
-MIT. See [LICENSE](LICENSE).
-
-
