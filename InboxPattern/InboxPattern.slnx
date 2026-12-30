@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="License" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="InboxPattern.Tests/InboxPattern.Tests.csproj" />
+  <Project Path="InboxPattern/InboxPattern.csproj" />
+</Solution>
